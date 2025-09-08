@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "totalResults": 34,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Rolling Stone"
+      },
+      "author": "Anna Peele",
+      "title": "You Know the ‘Crazy, Weird’ Meg Stalter. Now Meet the Real Her - Rolling Stone",
+      "description": "'Hacks' breakout Meg Stalter on her new Netflix series 'Too Much,' working with creator Lena Dunham, stand-up comedy, growing up in Ohio, and more.",
+      "url": "http://www.rollingstone.com/tv-movies/tv-movie-features/meg-stalter-too-much-interview-1235356438/",
+      "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2025/06/NOT-WM_megstalter_rollingstone_FINALS_2.jpg?crop=0px%2C182px%2C1600px%2C900px&resize=1600%2C900",
+      "publishedAt": "2025-07-11T05:42:06Z",
+      "content": "Meg Stalter was fighting in a hot tub. She had come to a water park in Wisconsin to relax between stops on her comedy tour, which was styled as a series of fake rallies for a rich, famous, and cluele… [+14871 chars]"
+    },
+    {
+      "source": {
+        "id": "nbc-news",
+        "name": "NBC News"
+      },
+      "author": "Phil Helsel",
+      "title": "Feds offer $50,000 reward in apparent firing of gun at agents after clash with protesters - NBC News",
+      "description": "LOS ANGELES — The FBI is offering a $50,000 reward in the search for someone who appeared to fire a pistol at federal immigration agents during protests Thursday near Los Angeles, the U.S. attorney for the region said.U.S.",
+      "url": "https://www.nbcnews.com/news/us-news/feds-offer-50000-reward-apparent-firing-gun-agents-clash-protesters-rcna218195",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2025-07/250711-federal-agents-rs-4dfb9d.jpg",
+      "publishedAt": "2025-07-11T05:27:00Z",
+      "content": "LOS ANGELES The FBI is offering a $50,000 reward in the search for someone who appeared to fire a pistol at federal immigration agents during protests Thursday near Los Angeles, the U.S. attorney for… [+2701 chars]"
+    },
+    {
+      "source": {
+        "id": "associated-press",
+        "name": "Associated Press"
+      },
+      "author": null,
+      "title": "Mavericks rookie Cooper Flagg all business as he makes his professional debut at NBA Summer League - AP News",
+      "description": "Cooper Flagg made his professional debut Thursday night in the NBA Summer League and celebrated an 87-85 win over Bronny James and the Los Angeles Lakers. Flagg finished with 10 points on 5-for-21 shooting, including 0 for 5 from 3-point range. He also had si…",
+      "url": "https://apnews.com/article/nba-summer-league-cooper-flagg-dallas-mavericks-f1767133eed7ba5e540c0d96b3a42429",
+      "urlToImage": "https://dims.apnews.com/dims4/default/7413a85/2147483647/strip/true/crop/3350x1884+0+206/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F6c%2Fab%2F38ad4aad3c4e51eef6590f2c2d19%2F4d77dd86e1c84a11898c9c3305f168b9",
+      "publishedAt": "2025-07-11T05:09:00Z",
+      "content": "LAS VEGAS (AP) Cooper Flagg made his professional debut Thursday night in the NBA Summer League and celebrated an 87-85 win over Bronny James and the Los Angeles Lakers.\r\nFlagg finished with 10 point… [+3893 chars]"
+    }
+  ]
+}

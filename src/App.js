@@ -1,25 +1,51 @@
-import logo from './logo.svg';
 import './App.css';
+import React, { Component } from 'react';
+import Navbar from './component/Navbar';
+import News from './component/News';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+export default class App extends Component {
+  pageSize =15;
+  render() {
+    return (
+      <div>
+        <Router>
+          <Navbar />
+           <Routes>
+         <Route
+    exact
+    path="/"
+    element={<News key="home" pageSize={this.pageSize} country="us" category="general" />}
+  />
+            <Route
+              exact
+            
+              path="/general"
+              element={<News key="general" pageSize={this.pageSize} country="us" category="general" />}
+            />
+            <Route
+              exact
+              path="/business"
+              element={<News key="business" pageSize={this.pageSize} country="us" category="business" />}
+            />
+            <Route
+              exact
+              path="/entertainment"
+              element={<News key="entertainment" pageSize={this.pageSize} country="us" category="entertainment" />}
+            />
+            <Route
+              exact
+              path="/esports"
+              element={<News key="sports" pageSize={this.pageSize} country="us" category="sports" />}
+            />
+            <Route
+              exact
+              path="/technology"
+              element={<News key="technology" pageSize={this.pageSize} country="us" category="technology" />}
+            />
+          </Routes>
+        </Router>
+      </div>
+    );
+  }
 }
-
-export default App;
